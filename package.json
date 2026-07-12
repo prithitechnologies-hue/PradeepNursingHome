@@ -1,0 +1,16 @@
+{
+  "name": "video-consult-token-server",
+  "version": "1.0.0",
+  "description": "Issues short-lived Agora RTC tokens for the video consultation feature.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "agora-token": "^2.0.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
